@@ -8,7 +8,7 @@ func main() {
 	var str, revers string
 	fmt.Scan(&str)
 	str_rune := []rune(str)
-	for _, i:= range str_rune {
+	for i := range str_rune {
 		revers = string(str_rune[i]) + string(revers)
 		if i == len(str_rune) {
 			break
